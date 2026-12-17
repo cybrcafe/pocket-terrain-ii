@@ -1,0 +1,15 @@
+{
+  "name": "Pocket Terrain II",
+  "version": "v2.4.9",
+  "type": "TOOL",
+  "description": "A controller-first 3D landscape toy. Sculpt terrain, place objects, and bring a tiny world to life with skies, fog, and animation.",
+  "author": "Cyber-Cafe",
+  "repo_url": "https://github.com/cybrcafe/pocket-terrain-ii",
+  "release_filename": "Pocket.Terrain.II.pak.zip",
+  "platforms": [
+    "tg5040"
+  ],
+  "changelog": {
+    "v2.4.9": "First Pak Store package, using the Pocket Terrain II 2.49 TrimUI Brick Pro / NextUI build."
+  }
+}
