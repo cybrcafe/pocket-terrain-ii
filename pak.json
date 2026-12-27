@@ -1,8 +1,8 @@
 {
   "name": "Pocket Terrain II",
-  "version": "v2.5.0",
+  "version": "v2.6.0",
   "type": "TOOL",
-  "description": "A controller-first 3D landscape toy with 32 worlds, props, weather and animation. Brick Pro beta. Physical testing pending.",
+  "description": "Build and animate a 3D scene in 32 worlds. Save your scenes, bookmark camera views and export clean PNGs on TrimUI Brick Pro.",
   "author": "Cyber-Cafe",
   "repo_url": "https://github.com/cybrcafe/pocket-terrain-ii",
   "release_filename": "Pocket.Terrain.II.pak.zip",
@@ -10,6 +10,7 @@
     "tg5040"
   ],
   "changelog": {
+    "v2.6.0": "Full scene saves with thumbnail gallery and recovery, PNG export, object Outliner, favorites, camera bookmarks, lighting controls and new animation tools. Tested on Brick Pro. Back up your data and keep .userdata intact.",
     "v2.5.0": "Brick Pro beta. 32 worlds, 120 starting views, editable foundations and planes, and Smart Randomize. ARM64 launcher tested in emulation. Physical hardware testing pending. Back up your current Pak and keep .userdata intact.",
     "v2.4.9": "First Pak Store package, using the Pocket Terrain II 2.49 TrimUI Brick Pro / NextUI build."
   }
