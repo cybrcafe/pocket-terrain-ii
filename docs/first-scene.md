@@ -33,12 +33,21 @@ New props start **Free**. To change the fish's height, tap **Select** (`Tab`) to
 3. Press **Start** (`Enter`) to rewind. At **F000**, press **A** to set the first key.
 4. While paused, move the fish sideways with the left stick (`J` / `O`). Let go when you like its new position. **Unkeyed** means you can still cancel the move with **B**.
 5. Tap **R1** (`R`) four times. Each tap jumps 15 frames. The new position stays with you as you scrub to **F060**, halfway through the five-second timeline.
-6. Press **A** to set the second key. Press **X** to play from the beginning. Press **X** again to pause.
+6. Press **A** to set the second key. Press **Start** (`Enter`) to rewind, then **X** to play. Press **X** again to pause.
 
 ![Animate on the Blue Tang track at frame 60, with diamonds at zero and 2.50 seconds and two of twelve keys used](images/two-keys.png)
 
 The fish moves for 2.5 seconds and then holds its pose. For a return trip, pause, scrub to **F060**, move the fish back toward its starting point, then scrub to **F120** and key it again. To change how it moves between two keys, pause at the earlier key and press **Y** to cycle the interpolation.
 
-**Keep the app open while you work.** Each track holds up to 12 keys. Quitting discards the scene and animation.
+Each track holds up to 12 keys. In 2.6, you can also pause and press **R2** (`E`) to open **Key Tools**. Choose **Playback**, select **Ping Pong** with left/right and press **A**. Choose **Present** to watch the swim repeat in both directions. **B** returns you to the paused frame.
+
+## 5. Save the swim in 2.6
+
+1. Press **B** to leave Key Tools if it’s open. With playback paused and both keys set, press **B** to leave Animate.
+2. From the editor, press **Start → R1** (`Enter`, `R`). On **Save**, pick an empty slot and press **A** to name the scene.
+3. Press **Start** (`Enter`) and wait for **Saved**. Press **Y** to find the thumbnail in your gallery. Next time, use **Open** to bring back the fish and its animation.
+4. To keep a still, select **PNG** in Scenes. Windows and Linux also have **Clip** for a five-second sequence of 120 PNGs. See [Scenes and export](scenes.md) for the output folders.
+
+On AYN Thor beta 8 (2.5.0), stop after setting the keys. That version keeps the scene and animation only until you quit.
 
 [Controls](controls.md) · [Flood a room](foundations.md) · [Tune a Synthwave grid](synthwave.md)

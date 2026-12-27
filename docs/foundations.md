@@ -31,10 +31,14 @@ In **Worlds**, highlight a different world and press **L1** (`L`) for **Borrow**
 
 Just want the props? Highlight the other world and press **X** to add its pool to your choices. Leave Worlds with **B** and open **Create → Models**. Press **X** on the same world in Worlds to stop borrowing its pool. Objects you already placed stay in the scene.
 
-## Save a foundation on Brick
+## Keep the flooded room
+
+In 2.6, apply the plane with **A** and return to the editor. Open **Start → R1** (`Enter`, `R`), choose an empty slot on **Save**, press **A** to name it and press **Start** (`Enter`) to save. The [scene file](scenes.md) keeps the waterline, room, objects and animation together. Save the dry and flooded versions in different slots to keep both.
+
+### Save just the foundation on Brick
 
 In **Plane**, press **Y** to apply and save a foundation preset for the current world. There’s one slot per world. To recall it, return to that world, open **Foundation → Plane**, press **L1** and review the preview. Press **A** to apply or **B** to cancel.
 
-This preset covers the foundation settings, including the plane. Placed objects and animation tracks last only for this session. The desktop and Thor editions also keep foundation changes in memory only.
+This Brick preset stores the foundation and plane separately from your named scenes. To keep placed objects and animation too, use **Scenes → Save**. On AYN Thor beta 8 (2.5.0), changes last only for the current session.
 
 [Customize a Synthwave grid](synthwave.md) · [Controls](controls.md)
