@@ -2,7 +2,7 @@
 
 Build a tiny 3D world with a controller. Pick a place, shape the land, move the waterline and animate a five-second scene.
 
-**[Download 2.6.0](https://github.com/cybrcafe/pocket-terrain-ii/releases/tag/v2.6.0)** · [Install](docs/install.md) · [Make your first scene](docs/first-scene.md) · [Controls](docs/controls.md) · [Release notes](https://github.com/cybrcafe/pocket-terrain-ii/releases)
+**[Download 2.6.2](https://github.com/cybrcafe/pocket-terrain-ii/releases/tag/v2.6.2)** · [Install](docs/install.md) · [Make your first scene](docs/first-scene.md) · [Controls](docs/controls.md) · [Release notes](https://github.com/cybrcafe/pocket-terrain-ii/releases)
 
 ![Frutiger Aero open in the Pocket Terrain II editor, with the three tool shelves above a sunny island, palm and clownfish](docs/images/aero-editor.png)
 
@@ -10,12 +10,16 @@ Build a tiny 3D world with a controller. Pick a place, shape the land, move the 
 
 | Platform | Download | Getting started |
 | --- | --- | --- |
-| Windows x64 | [Ultra Mix++ ZIP](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.6.0/Pocket-Terrain-II-v2.6.0-Windows-x64-beta.zip) | **Beta.** Extract the whole folder and run `PocketTerrainII.exe`. |
-| Linux x64 | [Ultra Mix++ ZIP](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.6.0/Pocket-Terrain-II-v2.6.0-Linux-x64.zip) | Requires SDL 2 and glibc 2.38 or newer. |
-| TrimUI Brick Pro · NextUI | [Manual install ZIP](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.6.0/Pocket-Terrain-II-v2.6.0-Brick-Pro-NextUI.zip) | Merge `Tools` into the SD card root. Keep `.userdata` intact. |
+| Windows x64 | [Ultra Mix++ ZIP](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.6.2/Pocket-Terrain-II-v2.6.2-Windows-x64-beta.zip) | **Beta.** Extract the whole folder and run `PocketTerrainII.exe`. |
+| Linux x64 | [Ultra Mix++ ZIP](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.6.2/Pocket-Terrain-II-v2.6.2-Linux-x64.zip) | Requires SDL 2 and glibc 2.38 or newer. |
+| TrimUI Brick Pro · NextUI | [Manual install ZIP](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.6.2/Pocket-Terrain-II-v2.6.2-Brick-Pro-NextUI.zip) | Merge `Tools` into the SD card root. Keep `.userdata` intact. |
 | AYN Thor · Android ARM64 | [2.5.0 APK](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.5.0/Pocket-Terrain-II-v2.5.0-Thor-beta8-arm64.apk) | **Beta 8. Fresh installs only.** The signing key changed. Keep any earlier beta and its data. |
 
-2.6.0 has been tested on Brick Pro and Linux. Windows native testing is pending. The Thor download remains on 2.5.0. [Installation, compatibility and checksums](docs/install.md)
+2.6.2 has been tested on Brick Pro and Linux. Windows native testing is pending. The Thor download remains on 2.5.0. [Installation, compatibility and checksums](docs/install.md)
+
+## Build a background
+
+Open **Sky & Fog → Y → Y**. Stack stars, a gold moon and a mountain range over your scene. All three layers leave the 12 object slots free. [Try the Beach at dusk tutorial](docs/scenes.md#build-a-background).
 
 ## Start with an island
 
@@ -40,4 +44,4 @@ There are 32 worlds and 120 starting views. A foundation can be an island, a roo
 | [![Shallow water around a chair and cabinet under fluorescent lights in the Backrooms](docs/images/flooded-room.png)](docs/foundations.md) | [![Cyan grid lines follow rolling Synthwave hills under a striped sunset](docs/images/grid-hills.png)](docs/synthwave.md) |
 | Raise the water without moving the furniture. | Change the line colors, spacing, weight and sky. |
 
-Pocket Terrain II by **Cyber-Café** · [Third-party notices](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.6.0/Pocket-Terrain-II-v2.6.0-Notices.txt)
+Pocket Terrain II by **Cyber-Café** · [Third-party notices](https://github.com/cybrcafe/pocket-terrain-ii/releases/download/v2.6.2/Pocket-Terrain-II-v2.6.2-Notices.txt)

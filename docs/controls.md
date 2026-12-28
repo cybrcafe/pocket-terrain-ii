@@ -2,7 +2,7 @@
 
 # Controls
 
-These controls cover 2.6.0 on Brick Pro, Linux and Windows. Thor beta 8 uses the [2.5.0 controls](https://github.com/cybrcafe/pocket-terrain-ii/blob/62d51366bb7be4543c914273168982521bdc3179/docs/controls.md).
+These controls cover 2.6.2 on Brick Pro, Linux and Windows. Thor beta 8 uses the [2.5.0 controls](https://github.com/cybrcafe/pocket-terrain-ii/blob/62d51366bb7be4543c914273168982521bdc3179/docs/controls.md).
 **Use the D-pad for menus and the right stick for the camera.** On desktop, the arrow keys steer the camera. Use `W`, `S`, `Z`, `C` to move through menus.
 
 The app shows Nintendo-style face positions. On an Xbox-style pad, follow the position of the button. For example, the app’s **A** means the right face button.
@@ -64,7 +64,7 @@ To set a Free object on the ground, tap **Select** (`Tab`) in Edit and press **A
 
 ### Sky & Fog
 
-- **Y** opens cloud and sky color controls. From there, **R1** (`R`) opens Lighting to adjust sun direction, strength, ambient tint and fog distance. **A** on the shelf rerolls land, **B** rerolls sky and **X** rerolls both. In a menu, follow its confirm and back hints.
+- **Y** opens cloud and sky color controls. Press **Y** again to [build a background](scenes.md#build-a-background) when the sky is visible. Use **L1/R1** (`L`/`R`) for layers, the D-pad (`W/S` and `Z/C`) for fields and values, **A** to keep or **B** to cancel. From Sky, **R1** (`R`) opens Lighting to adjust sun direction, strength, ambient tint and fog distance. **A** on the shelf rerolls land, **B** rerolls sky and **X** rerolls both. In a menu, follow its confirm and back hints.
 - **D-pad Up** previews Smart Randomize. **Y** rerolls the suggestion. Hold **X** to compare with the original, then press **A** to apply or **B** to cancel.
 - Tap **R4** to toggle a lock. Hold it to choose Land or Sky. On a mapped controller without R4, use **Shift + R1** here. Desktop also accepts `P`.
 
