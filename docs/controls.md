@@ -1,15 +1,10 @@
 [Pocket Terrain II](../README.md) / Controls
 
-# Controls
-
-These controls cover 2.6.2 on Brick Pro, Linux and Windows. Thor beta 8 uses the [2.5.0 controls](https://github.com/cybrcafe/pocket-terrain-ii/blob/62d51366bb7be4543c914273168982521bdc3179/docs/controls.md).
-**Use the D-pad for menus and the right stick for the camera.** On desktop, the arrow keys steer the camera. Use `W`, `S`, `Z`, `C` to move through menus.
-
-The app shows Nintendo-style face positions. On an Xbox-style pad, follow the position of the button. For example, the app’s **A** means the right face button.
+# Controls · 2.7.0
 
 | Action | Controller | Keyboard |
 | --- | --- | --- |
-| Worlds | Menu or Guide | `M` |
+| Moods | Menu or Guide | `M` |
 | Confirm / back | A (right) / B (bottom) | `A` / `B` |
 | Other face actions | X (top) / Y (left) | `X` / `Y` |
 | Up / down / left / right | D-pad | `W` / `S` / `Z` / `C` |
@@ -27,61 +22,35 @@ The app shows Nintendo-style face positions. On an Xbox-style pad, follow the po
 
 On a desktop gamepad, use **Select + L3** if the system reserves Guide. In the editor, tap **Select** again to clear the **Shift** badge before changing shelves.
 
-## Save and export
 
-In **Scenes**, use **L1/R1** (`L` / `R`) to switch between Save, Open, Recover, PNG and the desktop-only Clip tab. PNG saves a clean still. Clip exports 120 numbered PNGs at 24 fps. See [Scenes](scenes.md) for opening a backup or moving a save to another device.
+## Build your first scene
 
-In Worlds, Models, 2D Props, Materials or Material Lab, press **Select** (`Tab`) to see Favorites and Recent. **X** stars the current item. **A** previews a pick back in the browser.
+New scenes open on the Sky & Fog shelf with an empty sky. Menu chooses the mood. The same models are available in every mood. R1 cycles shelves and L1 goes back.
 
-## Follow the active shelf
+1. Change to **Create** and press **B**. Choose **L2** for terrain. Use the D-pad to preview a piece of land and **A** to add it. Add another to build up a coastline. You can also start with models and no land.
+2. Press **B** again. From All, press **Down** for Animals and **Right** for Blue Tang. The smaller tag reads Reef Fish. Press **A** to choose it. Move the blinking preview with the left stick and press **A** to place it.
+3. In **Edit**, press **B** for the Outliner. Select a prop or terrain with **A**. Use **X** to hide, **Y** to lock and **R3** to request removal. On a prop, **R1** duplicates it. **L4** opens History. X undoes and Y redoes.
+4. Try **Sky & Fog → Down → R1 → Down** for Water Lab. Right previews Cove. Move through the rows with Up and Down and adjust with Left and Right. A commits the plane and B cancels. For Valley Fog, use **Sky & Fog → Down → R1 → R2** instead. Unlock the relevant layer if needed.
 
-With Shift off, **R1** cycles **Sky & Fog → Create → Edit → Sky & Fog**. **L1** goes the other way. The footer changes with the shelf.
+Models and sprites share 32 places. Terrain and planted vegetation use separate budgets. On a busy scene, try the lower detail setting or hide what you are not editing.
 
-### Create
+## Shape and shade
 
-- **B** opens the browser. Choose a palette with up/down and a model with left/right. Turn the preview with the right stick.
-- **A** chooses the model. Move the blinking preview with the left stick and press **A** again to place it. A scene holds **12 objects**.
-- In the browser, press **L3** to switch between 3D models and 2D props. For sprites, **L1** selects a flat sign and **R1** a camera-facing cutout.
-- **R4** opens [Animate](first-scene.md). Without a rear button, tap **Select** then D-pad **Up** on Create.
+Tap Select in Edit to latch Shift. Left stick moves the prop, right stick turns it and L1/R1 change size. Tap Select again to return to the usual camera controls.
 
-### Edit
+On a solid object, open **Edit → X** for Materials. In that browser, **Select → L2** opens Cyber-Café Originals and **Select → R2** opens Blends. Up and Down switch families. Left and Right choose a finish. Turn the preview with the right stick, hold Y to compare and press X to edit the recipe. A applies and B backs out.
 
-Use **left/right** to select an object. Up/down changes its shape. Move with the left stick. **X** opens Materials and **Y** rerolls the selected finish. In Materials, browse groups with up/down and finishes with left/right. Press **X** on a patterned finish for Material Lab. **A** applies and **B** backs out.
+For a row of props, open **Edit → B**, highlight a prop and press Right. Mark others with A. Leave the cursor on the anchor and click L3 for Arrange. Use Repeat Group in the group preview when you want copies.
 
-**B** opens the [Outliner](scenes.md#manage-objects). Browse with up/down, select with **A** or go back with **B**. Press **X** to hide or show, **Y** to lock or unlock, **L1** (`L`) to rename, or **R1** (`R`) to make a copy with its own empty track.
+## Save, animate and export
 
-Tap **Select** for Shift Edit. The camera stays still while you work.
+**Start → R1** opens Scenes. X finds an empty save slot. A opens naming and Start saves. On desktop F2 lets you type a name. Y opens the gallery. On the Open tab use A to select and A to confirm. Use a fresh slot when updating. Keep your original files for rollback. Versions up to PTSC 32 are readable here. Earlier apps cannot open newer formats. Imported sprites still need the matching local catalog.
 
-| Shift Edit | Controller | Keyboard |
-| --- | --- | --- |
-| Move / turn and tilt | Left / right stick | `I J K O` / arrows |
-| Switch horizontal rotation between yaw and roll | D-pad up or down | `W` or `S` |
-| Shrink / grow | L1 / R1 | `L` / `R` |
-| Lower / raise a Free object | L2 / R2 | `Q` / `E` |
-| Toggle Free / Grounded | A | `A` |
+**Start → L1** opens camera bookmarks. From Sky & Fog use **Down → R1 → R1 → A** to open Animate. Up and Down select a track. A sets a key. Move the selected object, scrub to a later frame, then press A again. X plays or pauses. B drops a pending pose. For a flying shot, select Camera and use **R2 → L3** to fly. The left stick moves and the right stick aims. L3 switches the left stick to height and zoom.
 
-To set a Free object on the ground, tap **Select** (`Tab`) in Edit and press **A** to switch it to Grounded.
+With two keys on an object or camera, pause and press **R2 → X** for Tracks. Left and Right jump between keys. On the starting key press **L2** to edit timing, then **X** for Path. Choose a moving curve instead of Step for a visible arc. Bend sideways with Left or Right and lift or dip with Up or Down. L1/R1 scrub a frame. R2 plays or pauses the segment. Hold Y to compare. A applies timing and path together. B cancels. In Tracks, click R3 on a key to retime it.
 
-### Sky & Fog
+Open Scenes and choose PNG for a clean image. Desktop Clip exports a numbered PNG sequence. Check the range in Tracks before rendering. Let exports finish before closing.
 
-- **Y** opens cloud and sky color controls. Press **Y** again to [build a background](scenes.md#build-a-background) when the sky is visible. Use **L1/R1** (`L`/`R`) for layers, the D-pad (`W/S` and `Z/C`) for fields and values, **A** to keep or **B** to cancel. From Sky, **R1** (`R`) opens Lighting to adjust sun direction, strength, ambient tint and fog distance. **A** on the shelf rerolls land, **B** rerolls sky and **X** rerolls both. In a menu, follow its confirm and back hints.
-- **D-pad Up** previews Smart Randomize. **Y** rerolls the suggestion. Hold **X** to compare with the original, then press **A** to apply or **B** to cancel.
-- Tap **R4** to toggle a lock. Hold it to choose Land or Sky. On a mapped controller without R4, use **Shift + R1** here. Desktop also accepts `P`.
 
-## Animate
-
-While paused, move the object with the left stick and turn with the right. Hold **Select** (`Tab`) and use **L1/R1** (`L` / `R`) for size or **L2/R2** (`Q` / `E`) for height. Changing height makes the draft Free. **A** keys it at the current frame. **B** discards the draft.
-
-Press **R2** (`E`) alone on the paused timeline for [Key Tools](scenes.md#animate-and-present). Copy or paste keys, choose Once, Loop or Ping Pong, or choose **Present** for a continuous full-screen loop. **B** returns to the paused frame.
-
-## History and camera
-
-**L4** (`U`) opens the 12-step History. **X** undoes, **Y** redoes and **B** returns. Without L4, go to Create or Sky & Fog, tap **Select**, then press D-pad **Right**.
-
-**Start → A** (`Enter`, `A`) opens Free Camera. Move with the left stick, look with the right, descend or rise with **L2/R2** and hold **R1** to travel faster. **B** restores the previous Orbit view.
-
-**Start → L1** (`Enter`, `L`) opens six bookmarks for this scene. Press **X** to store the current view, **A** to recall a saved view or **Y** to clear one.
-
-Tap **Select**, then **Menu** (`Tab`, `M`) to hide the interface. Repeat to show it. To inspect the geometry instead, open **Start → Y** and choose **Wireframe** in Settings on a single screen.
-
-[First scene](first-scene.md) · [Foundations and planes](foundations.md) · [Synthwave grid colors](synthwave.md)
+[Save, recover and export](scenes.md)

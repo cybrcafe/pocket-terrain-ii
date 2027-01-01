@@ -1,6 +1,8 @@
 [Pocket Terrain II](../README.md) / Synthwave
 
-# Change the Synthwave grid colors
+# Change the Synthwave grid colors · 2.6.2
+
+This walkthrough covers the [2.6.2 release](https://github.com/cybrcafe/pocket-terrain-ii/releases/tag/v2.6.2). In 2.7.0, Menu chooses a mood. Add terrain and grids through **Create → B → L2** and select them in **Edit → B**. See [the current workflow](foundations.md).
 
 **Start on Synthwave land.** In **Worlds**, highlight **Synthwave**, press **A**, choose **Infinite Grid** and press **A** again. Highlighting the tile alone leaves your current world active. Borrowing only the Synthwave sky or props also leaves the land unchanged.
 
